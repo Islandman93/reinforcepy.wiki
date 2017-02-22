@@ -1,6 +1,7 @@
 # V0.4
 * Recurrent network support for Async methods
 * Cleaning up running the async examples. Adding examples that show different network structure
+* Benchmarking performance on more roms
 * Documentation and tests
 
 # Other stuff
